@@ -1,0 +1,129 @@
+body {
+    background-color: rgb(123, 118, 150);
+    margin: 0;
+}
+
+.footer {
+    background-color: #121737;
+
+}
+
+.borde {
+    display: flex;
+    font-size: 12px;
+    margin-left: 40px;
+    margin-right: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 5px;
+}
+
+.borde>.home>h3,
+.pricing>h3,
+.company>h3,
+.contact>h3 {
+    color: #FE7B22;
+    margin-bottom: 30px;
+}
+
+.borde>.home>p,
+.pricing>p,
+.company>p,
+.contact>p,
+.logo>p {
+    color: white;
+    margin-top: -10px;
+
+}
+
+.logo>img {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    filter: brightness(2.5) invert(1);
+}
+
+.home,
+.pricing,
+.company,
+.contact {
+    width: 22%;
+}
+
+.logcont {
+    display: flex;
+}
+
+.log {
+    width: 50px;
+    height: 27px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #8B4A2A;
+    width: 20%;
+    border-radius: 50%;
+    text-align: center;
+    color: white;
+}
+
+.log>a>i {
+    color: white;
+}
+
+.create {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FE7B22;
+    height: 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    border: none;
+}
+
+.login {
+    background-color: #121737;
+    color: #FE7B22;
+    border: none;
+}
+
+.linea {
+    background-color: #FE7B22;
+    height: 1px;
+    border: none;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.abajo {
+    color: white;
+    text-align: center;
+    padding-bottom: 5px;
+}
+
+.log:hover{
+    color: #121737;
+}
+
+@media (max-width: 768px) {
+    .borde {
+        text-align: center;
+        flex-direction: column;
+    }
+
+    .home,
+    .pricing,
+    .company,
+    .contact {
+        width: 100%;
+    }
+
+    .log{
+        width: 100%;
+        width: 27px;
+        height: 27px;
+        text-align: center;
+    }
+
+    .logcont{
+        margin-left: 110px;
+    }
+}
